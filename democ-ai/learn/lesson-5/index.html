@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:," />
+  <title>บทที่ 5 เบื้องหลังแบบไม่ต้องคำนวณ | nithep.com</title>
+  <meta name="description" content="บทที่ 5 ของหลักสูตรปัญญาประดิษฐ์สำหรับคนตัวเล็ก เรียนฟรี — เครือข่ายประสาทเทียมและแบบจำลองภาษาเล่าแบบไม่ต้องคำนวณ พร้อมวิธีจับอาการหลอนอย่างมั่นใจ" />
+  <link rel="canonical" href="https://nithep.com/democ-ai/learn/lesson-5/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="บทที่ 5 เบื้องหลังแบบไม่ต้องคำนวณ" />
+  <meta property="og:description" content="เครือข่ายประสาทเทียมและแบบจำลองภาษาเล่าแบบไม่ต้องคำนวณ พร้อมวิธีจับอาการหลอนอย่างมั่นใจ" />
+  <meta property="og:url" content="https://nithep.com/democ-ai/learn/lesson-5/" />
+  <link rel="alternate" type="text/markdown" href="/democ-ai/learn/lesson-5.md">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "บทที่ 5 เบื้องหลังแบบไม่ต้องคำนวณ",
+  "author": {
+    "@type": "Person",
+    "name": "Nithep Choensawat",
+    "alternateName": "นิเทพ เชิญสวัสดิ์"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "T.C.Com"
+  },
+  "inLanguage": "th",
+  "datePublished": "2026-12-17",
+  "url": "https://nithep.com/democ-ai/learn/lesson-5/",
+  "isPartOf": {
+    "@type": "Course",
+    "name": "ปัญญาประดิษฐ์สำหรับคนตัวเล็ก",
+    "url": "https://nithep.com/democ-ai/learn/"
+  }
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:light dark;--ink:#102033;--ink-2:#293a4e;--muted:#657283;--paper:#f4f6f7;--surface:#ffffff;--line:#d9dee3;--navy:#0a223d;--navy-2:#153651;--orange:#ee6b28;--orange-2:#ff8b49;--font:"Prompt",sans-serif;--mono:"IBM Plex Mono",monospace}
+    @media(prefers-color-scheme:dark){:root{--ink:#eef3f7;--ink-2:#ccd7e0;--muted:#9daab6;--paper:#081420;--surface:#0f2030;--line:#294054;--navy:#06111d;--navy-2:#14314b;--orange:#ff7b38;--orange-2:#ff9a61}}
+    html[data-theme="light"]{--ink:#102033;--ink-2:#293a4e;--muted:#657283;--paper:#f4f6f7;--surface:#ffffff;--line:#d9dee3;--navy-2:#153651;--orange:#ee6b28;--orange-2:#ff8b49}
+    html[data-theme="light"] .nav-shell{background:color-mix(in srgb,var(--surface) 94%,transparent)} html[data-theme="light"] footer{background:#e7eef4;color:var(--ink)} html[data-theme="light"] .footer-bottom{border-top-color:var(--line);color:var(--muted)}
+    .theme-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 14px;font:600 13px var(--font);cursor:pointer;white-space:nowrap}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.8}
+    a{color:inherit}.wrap{width:min(880px,calc(100% - 40px));margin:auto}
+    .nav-shell{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 94%,transparent);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    nav{height:70px;display:flex;align-items:center;gap:30px}.nav-mark{font-weight:700;color:var(--navy-2);display:flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none}.nav-mark:before{content:"";width:11px;height:31px;background:var(--orange);display:block}
+    .nav-links{margin-left:auto;display:flex;align-items:center;gap:26px;font-size:14px;font-weight:500}.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--orange)}.nav-cta{border:1px solid var(--ink);padding:8px 15px}
+    .menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:42px;height:42px;font-size:21px}
+    header{padding:72px 0 36px}.kicker{font:600 12px var(--mono);color:var(--orange);letter-spacing:.06em}.header-meta{margin-top:16px;color:var(--muted);font-size:14px}
+    article{background:var(--surface);border:1px solid var(--line);padding:clamp(28px,6vw,64px);margin-bottom:48px}
+    article h1{font-size:clamp(34px,6vw,56px);line-height:1.12;letter-spacing:-.035em;margin:18px 0 24px}
+    article h2{font-size:clamp(26px,4vw,36px);margin:56px 0 18px;line-height:1.18}
+    article p{margin:0 0 22px;color:var(--ink-2)}
+    article p.lead{font-size:20px;color:var(--ink);line-height:1.9}
+    .backlink{display:inline-flex;gap:8px;text-decoration:none;color:var(--orange);font-weight:600}
+    footer{background:var(--navy);color:#fff;padding:40px 0}.footer-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);display:flex;justify-content:space-between;gap:20px;color:#9fb0bf;font-size:12px}
+    @media(max-width:900px){.nav-links{display:none;position:absolute;left:0;right:0;top:70px;background:var(--surface);padding:18px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.menu-btn{display:block;margin-left:0}.theme-btn{margin-left:auto}}
+    @media(max-width:600px){.wrap{width:min(100% - 28px,880px)}nav{height:62px}.nav-links{top:62px}header{padding:56px 0 28px}article{padding:26px 22px}.footer-bottom{display:block}.footer-bottom span{display:block;margin-top:8px}}
+  </style>
+</head>
+<body>
+  <div class="nav-shell">
+    <nav class="wrap" aria-label="เมนูหลัก">
+      <a class="nav-mark" href="/">nithep.com</a>
+      <button class="menu-btn" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="/#systems">งานระบบ</a>
+        <a href="/#knowledge">โซนความรู้</a>
+        <a href="/#contact">ติดต่อ</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-pressed="true">ธีมเดิม</button>
+      </div>
+    </nav>
+  </div>
+  <header>
+    <div class="wrap">
+      <span class="kicker">ปัญญาประดิษฐ์สำหรับคนตัวเล็ก · บทที่ 5 จาก 6</span>
+      <h1>บทที่ 5 เบื้องหลังแบบไม่ต้องคำนวณ</h1>
+      <div class="header-meta">โดย นิเทพ เชิญสวัสดิ์ · T.C.Com · หลักสูตรปัญญาประดิษฐ์สำหรับคนตัวเล็ก (เรียนฟรี) · อ่านราว 25 นาที</div>
+      <div class="header-meta"><a class="backlink" href="/democ-ai/learn/">← กลับสู่สารบัญหลักสูตร</a></div>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <article>
+        <h2>ตอนที่ 5.1 เครือข่ายประสาทเทียม โดยการเปรียบเทียบ</h2>
+        <p>ชื่อเครือข่ายประสาทเทียมฟังดูยาก แต่หลักคิดของมันเรียบง่าย ลองนึกถึงทีมงานหลายชั้นในร้านใหญ่ ชั้นแรกมีพนักงานหลายคน แต่ละคนสังเกตเรื่องเล็ก ๆ คนละอย่าง คนหนึ่งดูสีของสินค้า อีกคนดูรูปทรง อีกคนดูตัวหนังสือบนฉลาก แต่ละคนส่งสิ่งที่ตัวเองเห็นต่อไปให้ชั้นถัดไป ชั้นถัดไปรวมสัญญาณเล็ก ๆ เหล่านั้นเข้าด้วยกันจนเริ่มเห็นเป็นภาพรวม และชั้นสุดท้ายจึงตัดสินใจว่าสิ่งที่เห็นคืออะไร</p>
+        <p>เครือข่ายประสาทเทียมทำงานแบบเดียวกัน จุดเล็ก ๆ จำนวนมากในเครื่องแต่ละจุดรับสัญญาณเข้ามา ชั่งน้ำหนักว่าสัญญาณนั้นสำคัญแค่ไหน แล้วส่งต่อไปให้จุดในชั้นถัดไป เมื่อสัญญาณไหลผ่านหลายชั้น เครื่องจะค่อย ๆ แยกแยะได้ว่าภาพนี้คืออะไร เสียงนี้พูดว่าอะไร หรือประโยคนี้หมายความว่าอย่างไร โดยไม่มีใครเขียนกฎตายตัวไว้ให้ทีละข้อ</p>
+        <p>สิ่งที่ทำให้มันเก่งคือการปรับน้ำหนักจากตัวอย่างจำนวนมาก ทุกครั้งที่มันตอบผิด ระบบจะย้อนกลับไปปรับน้ำหนักของจุดต่าง ๆ เล็กน้อยให้ครั้งต่อไปใกล้ความจริงมากขึ้น ทำซ้ำหลายล้านครั้ง มันจึงแยกแยะได้แม่นขึ้นเรื่อย ๆ นี่คือเหตุผลเดียวกับบทที่ 4 ว่าทำไมข้อมูลตัวอย่างจึงเป็นครูของเครื่อง เพราะน้ำหนักทุกจุดถูกสอนมาจากตัวอย่างเหล่านั้น</p>
+        <p>สรุปประจำตอน: เครือข่ายประสาทเทียมคือทีมงานหลายชั้นในเครื่อง แต่ละจุดชั่งน้ำหนักสัญญาณและเรียนรู้จากตัวอย่างที่ตอบผิด</p>
+        <h2>ตอนที่ 5.2 แบบจำลองภาษา เครื่องที่เดาคำต่อไปเก่งที่สุด</h2>
+        <p>เครื่องมือปัญญาประดิษฐ์ที่เราใช้คุยกันทุกวันนี้ส่วนใหญ่เป็นแบบจำลองภาษา คือเครื่องที่ถูกฝึกจากหนังสือและข้อความจำนวนมหาศาล ให้ทำสิ่งเดียวเก่งมาก คือเดาว่าคำต่อไปน่าจะเป็นคำอะไร เมื่อเราพิมพ์ประโยคค้างไว้ มันจะคำนวณว่าคำใดมีโอกาสตามมาสูงที่สุด แล้วต่อประโยคไปทีละคำจนกลายเป็นคำตอบที่อ่านรู้เรื่อง</p>
+        <p>เพราะมันฝึกจากข้อความของมนุษย์จำนวนมาก มันจึงเขียนได้หลายรูปแบบ ทั้งจดหมาย ประกาศ บทสรุป และคำตอบเชิงอธิบาย และเพราะมันเดาจากรูปแบบของภาษา ไม่ได้ค้นจากความจริงโดยตรง คำตอบของมันจึงลื่นไหลและน่าเชื่อถือในเชิงภาษาเสมอ แม้เนื้อหาข้างในอาจผิด นี่ไม่ใช่ข้อบกพร่องที่แก้หายขาด แต่เป็นธรรมชาติของเครื่องชนิดนี้ที่ผู้ใช้ต้องรู้ทัน</p>
+        <p>วิธีใช้ให้ได้ประโยชน์คือ ใช้มันเป็นผู้ช่วยร่างและเรียบเรียง ไม่ใช่ผู้รู้ความจริงแทนเรา เรื่องที่ต้องการความถูกต้อง เช่น ราคา กฎหมาย หรือข้อมูลสินค้าเฉพาะรุ่น ต้องให้มันอ้างจากข้อมูลที่เราป้อนให้หรือแหล่งที่ตรวจได้ และเจ้าของตรวจซ้ำก่อนใช้ตามกฎเดิมของเรา</p>
+        <p>สรุปประจำตอน: แบบจำลองภาษาคือเครื่องเดาคำต่อไปที่เก่งที่สุด คำตอบจึงลื่นไหลเสมอ แต่ไม่ได้แปลว่าถูกเสมอ</p>
+        <h2>ตอนที่ 5.3 อาการหลอนอย่างมั่นใจ และวิธีตรวจพื้นฐาน</h2>
+        <p>อาการหลอนของเครื่องคือการที่มันแต่งข้อมูลขึ้นมาอย่างแนบเนียนเมื่อไม่มีข้อมูลพอ เช่น อ้างชื่อหนังสือที่ไม่มีอยู่จริง บอกตัวเลขที่ฟังดูสมเหตุสมผลแต่ไม่ตรงความจริง หรือสรุปเรื่องที่เราให้ไปโดยเติมรายละเอียดที่ต้นฉบับไม่ได้พูดไว้ อาการนี้อันตรายตรงที่น้ำเสียงของมันไม่เปลี่ยนเลยระหว่างตอนที่รู้จริงกับตอนที่แต่งขึ้น</p>
+        <p>วิธีตรวจพื้นฐานมีสามอย่างที่ทำได้ทุกคน อย่างแรก ถามแหล่งที่มา ให้มันบอกว่าคำตอบมาจากไหน แล้วเปิดแหล่งนั้นตรวจเอง ถ้ามันบอกแหล่งไม่ได้หรือแหล่งไม่มีอยู่จริง ให้ถือว่าคำตอบนั้นยังใช้ไม่ได้ อย่างที่สอง ตรวจจุดเสี่ยงก่อนเสมอ คือตัวเลข ชื่อคน ชื่อเฉพาะ และวันที่ ตามที่พูดไว้ในบทที่ 2 อย่างที่สาม ทดสอบด้วยเรื่องที่ตัวเองรู้จริงเป็นครั้งคราว ถามเรื่องในกิจการของตัวเองที่เรารู้คำตอบอยู่แล้ว ดูว่ามันตอบตรงหรือแต่งเพิ่ม วิธีนี้ทำให้เรารู้ระดับความไว้ใจที่ควรให้มันในงานแต่ละชนิด</p>
+        <p>เมื่อตรวจเป็นนิสัย อาการหลอนจะไม่ใช่เรื่องน่ากลัว แต่เป็นข้อจำกัดที่จัดการได้ เหมือนรู้ว่าพนักงานคนนี้ร่างเอกสารเก่งแต่ตัวเลขต้องตรวจทุกครั้ง เราก็ยังใช้งานเขาได้เต็มที่ในขอบเขตที่เหมาะสม</p>
+        <p>สรุปประจำตอน: เครื่องแต่งข้อมูลได้แนบเนียนโดยน้ำเสียงไม่เปลี่ยน ตรวจแหล่งที่มาและจุดเสี่ยงทุกครั้งจึงใช้ได้อย่างปลอดภัย</p>
+        <p>---</p>
+        <h2>แบบฝึกหัดท้ายบท</h2>
+        <p>ใช้เวลาราว 10 นาที ทำลงสมุดหรือพิมพ์ตอบในแชตก็ได้</p>
+        <ol>
+<li>ถามปัญญาประดิษฐ์หนึ่งเรื่องในกิจการหรือพื้นที่ของตัวเองที่เรารู้คำตอบจริงอยู่แล้ว แล้วจดว่ามันตอบตรง แต่งเพิ่ม หรือผิดตรงไหนบ้าง</li>
+<li>ถามมันต่อว่าคำตอบนั้นมาจากแหล่งใด แล้วลองเปิดแหล่งที่มันอ้างมาตรวจว่าตรงกันหรือไม่</li>
+<li>เขียนหนึ่งประโยคว่า จากการทดสอบนี้ งานชนิดใดในกิจการของตัวเองที่จะให้เครื่องช่วยร่างได้ และงานชนิดใดต้องตรวจละเอียดทุกครั้ง</li>
+</ol>
+      </article>
+      <div style="margin-bottom:20px"><a class="backlink" href="/democ-ai/learn/lesson-4/">← บทก่อนหน้า: บทที่ 4 เครื่องเรียนรู้จากข้อมูลของเราอย่างไร</a></div>
+      <div style="margin-bottom:20px"><a class="backlink" href="/democ-ai/learn/lesson-6/">บทต่อไป: บทที่ 6 ผลกระทบและที่ยืนของคนตัวเล็ก →</a></div>
+      <div><a class="backlink" href="/democ-ai/learn/">← กลับสู่สารบัญหลักสูตร</a></div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-bottom"><span>ชั้นความรู้เปิดฟรี · งานระบบเป็นไปตามขอบเขตบริการของ ที.ซี.คอม</span><span class="mono">AGENT-FIRST</span></div>
+    </div>
+  </footer>
+  <script>
+    (function(){
+      var menuBtn=document.querySelector('.menu-btn');
+      var links=document.querySelector('.nav-links');
+      if(menuBtn&&links){menuBtn.addEventListener('click',function(){var open=links.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰';});}
+      var rootEl=document.documentElement;var themeBtn=document.getElementById('themeToggle');
+      function syncTheme(){var light=rootEl.getAttribute('data-theme')==='light';if(themeBtn){themeBtn.textContent=light?'ธีมเดิม':'ธีมสว่าง';themeBtn.setAttribute('aria-pressed',String(light));}}
+      if(themeBtn){themeBtn.addEventListener('click',function(){if(rootEl.getAttribute('data-theme')==='light'){rootEl.removeAttribute('data-theme');}else{rootEl.setAttribute('data-theme','light');}syncTheme();});}
+      syncTheme();
+    })();
+  </script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2deb898197af440f93e519d94b1c2002"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
