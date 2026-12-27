@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
+  <script>(function(){try{var t=localStorage.getItem('nithep-theme');if(t==='dark'){document.documentElement.removeAttribute('data-theme');}else if(t==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="icon" href="data:," />
   <title>ใครอายัดเงินในกระเป๋าดิจิทัลของคุณได้บ้าง | nithep.com</title>
   <meta name="description" content="อำนาจอายัดของผู้ออกเหรียญมูลค่าคงที่ — บทเรียนจากเหตุการณ์ Binance เดือนตุลาคม 2569 และคำถาม 3 ข้อที่คนตัวเล็กควรถามก่อนใช้เงินดิจิทัลแบบใหม่" />
@@ -135,7 +136,7 @@
       if(menuBtn&&links){menuBtn.addEventListener('click',function(){var open=links.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰';});}
       var rootEl=document.documentElement;var themeBtn=document.getElementById('themeToggle');
       function syncTheme(){var light=rootEl.getAttribute('data-theme')==='light';if(themeBtn){themeBtn.textContent=light?'ธีมเดิม':'ธีมสว่าง';themeBtn.setAttribute('aria-pressed',String(light));}}
-      if(themeBtn){themeBtn.addEventListener('click',function(){if(rootEl.getAttribute('data-theme')==='light'){rootEl.removeAttribute('data-theme');}else{rootEl.setAttribute('data-theme','light');}syncTheme();});}
+      if(themeBtn){themeBtn.addEventListener('click',function(){if(rootEl.getAttribute('data-theme')==='light'){rootEl.removeAttribute('data-theme');}else{rootEl.setAttribute('data-theme','light');}try{localStorage.setItem('nithep-theme',rootEl.getAttribute('data-theme')==='light'?'light':'dark');}catch(e){}syncTheme();});}
       syncTheme();
     })();
   </script>

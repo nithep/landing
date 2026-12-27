@@ -5,6 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
+  <script>(function(){try{var t=localStorage.getItem('nithep-theme');if(t==='dark'){document.documentElement.removeAttribute('data-theme');}else if(t==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();</script>
   <link rel="icon" href="data:," />
   <title>nithep.com — นิเทพ เชิญสวัสดิ์ | T.C.Com</title>
   <meta name="description"
@@ -1216,7 +1217,7 @@
       links.addEventListener('click', function (e) { if (e.target.tagName === 'A') { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = '☰'; } });
       var rootEl = document.documentElement; var themeBtn = document.getElementById('themeToggle');
       function syncTheme() { var light = rootEl.getAttribute('data-theme') === 'light'; themeBtn.textContent = light ? 'ธีมเดิม' : 'ธีมสว่าง'; themeBtn.setAttribute('aria-pressed', String(light)); }
-      themeBtn.addEventListener('click', function () { if (rootEl.getAttribute('data-theme') === 'light') { rootEl.removeAttribute('data-theme'); } else { rootEl.setAttribute('data-theme', 'light'); } syncTheme(); });
+      themeBtn.addEventListener('click', function () { if (rootEl.getAttribute('data-theme') === 'light') { rootEl.removeAttribute('data-theme'); } else { rootEl.setAttribute('data-theme', 'light'); } try { localStorage.setItem('nithep-theme', rootEl.getAttribute('data-theme') === 'light' ? 'light' : 'dark'); } catch (e) {} syncTheme(); });
       syncTheme();
     })();
   </script>
